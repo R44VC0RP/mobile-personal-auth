@@ -1,0 +1,9 @@
+{
+  "name": "mobile-personal-auth-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "bun run index.ts"
+  }
+}
